@@ -1,13 +1,14 @@
-# Заметка 1. Подготовка рабочего окружения
+# Note 1. Setting up the development environment
 
-Перед первой задачей участнику проекта нужно привести окружение к единому виду.
-Это значит установленный Git свежей версии, настроенные `user.name` и `user.email`,
-а также доступ к репозиторию по HTTPS или SSH. Разнобой в настройках чаще всего
-проявляется позже и неприятно: в истории появляются коммиты от неизвестных авторов,
-а автоматические отчёты по вкладу участников начинают врать.
+Before taking on a first task, a contributor needs to bring their environment to
+a common baseline. That means a recent version of Git, configured `user.name` and
+`user.email`, and access to the repository over HTTPS or SSH. Inconsistent
+settings usually surface later and in unpleasant ways: the history fills up with
+commits from unknown authors, and automated contribution reports start reporting
+numbers nobody can reconcile.
 
-Отдельного внимания заслуживают переводы строк. На Windows Git по умолчанию
-подставляет CRLF в рабочую копию, тогда как в репозитории хранится LF. Пока
-договорённость соблюдается всеми, различий в диффах не возникает. Если же кто-то
-отключит преобразование, ревьюер увидит файл, изменившийся целиком, вместо двух
-правок по существу.
+Line endings deserve separate attention. On Windows, Git checks files out with
+CRLF by default, while the repository stores LF. As long as everyone follows the
+same convention, no spurious differences appear in diffs. The moment someone
+turns the conversion off, a reviewer sees a file that changed in its entirety
+instead of the two edits that actually matter.
