@@ -7,7 +7,7 @@ workflow: task branches, pull requests, code review, merges and releases.
 ## What's inside
 
 - `README.md` — this description.
-- `docs/` — short notes on development processes (`note-1.md` … `note-5.md`).
+- `docs/` — short notes on development processes (`note-N.md`), one topic per file.
 
 ## How the work is organised
 
