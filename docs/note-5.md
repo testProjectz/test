@@ -1,13 +1,13 @@
-# Заметка 5. Процесс релизов
+# Note 5. The release process
 
-Релиз — это снимок состояния `main`, которому присвоено имя. Версия ставится
-тегом вида `v1.0`, и после публикации тег не переносится: внешние ссылки,
-отчёты и сборки должны указывать на неизменное содержимое. Если в релиз попала
-ошибка, выпускается следующая версия, а не правится предыдущая.
+A release is a snapshot of `main` that has been given a name. The version is
+recorded as a tag such as `v1.0`, and once published the tag is never moved:
+external links, reports and builds must keep pointing at unchanged content. If a
+release turns out to contain a bug, the next version is cut rather than the
+previous one patched in place.
 
-Описание релиза собирается из заголовков влитых pull request'ов — именно поэтому
-к ним предъявляются требования из предыдущих заметок. Когда заголовки
-осмысленны, автоматически сгенерированные примечания к релизу читаются как
-нормальный список изменений. Когда заголовки вида «fix» и «update», примечания
-приходится переписывать вручную, и шаг, который должен занимать минуту,
-растягивается на полчаса.
+Release notes are assembled from the titles of the merged pull requests, which is
+exactly why the earlier notes set expectations for them. When the titles are
+meaningful, automatically generated release notes read like a normal changelog.
+When they read "fix" and "update", the notes have to be rewritten by hand, and a
+step that should take a minute stretches into half an hour.
